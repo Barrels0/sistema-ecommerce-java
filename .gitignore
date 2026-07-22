@@ -1,0 +1,8 @@
+# Ignorar arquivos compilados do Java
+*.class
+/out/
+/target/
+
+# Ignorar configurações locais do IntelliJ
+.idea/
+*.iml
