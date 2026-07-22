@@ -3,8 +3,12 @@ public class CartaoCredito implements FormPagamento {
     private String ncard;
     private int parcela;
 
-    public CartaoCredito(String ncard){
+    public CartaoCredito(String ncard,int parcela){
+        if (parcela<=0 || parcela >12){
+            throw new PagamentoInvalidoException("❌ Erro de Negócio: A quantidade de parcelas deve ser maior que zero e menor que 12!");
+        }
         this.ncard = ncard;
+        this.parcela = parcela;
     }
 
     @Override

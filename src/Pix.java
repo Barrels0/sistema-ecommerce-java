@@ -6,7 +6,6 @@ public class Pix implements FormPagamento {
 
     @Override
     public void processarpagamento(double valor) {
-        valor -= 10;
         System.out.println("⚡ Pagamento via PIX processado com sucesso!");
         System.out.println("Chave Pix: " + chavePix +"\nValor cobrado: " + valor);
     }
